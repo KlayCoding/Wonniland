@@ -2531,8 +2531,8 @@
     },
     {
       "id": 56,
-      "claimed": false,
-      "location": "Pool 2 | ID: 056",
+      "claimed": true,
+      "location": "TeamPool | ID: 056",
       "gender": "Male",
       "owner_name": "FrryFan",
       "owner_sprite": "brendan",
@@ -5012,8 +5012,8 @@
     },
     {
       "id": 110,
-      "claimed": false,
-      "location": "Pool 2 | ID: 110",
+      "claimed": true,
+      "location": "TeamPool | ID: 110",
       "gender": "Male",
       "owner_name": "BD3",
       "owner_sprite": "brendan",
